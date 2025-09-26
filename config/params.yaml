@@ -1,0 +1,31 @@
+data:
+  data_path: "./data/raw"
+  processed_path: "./data/processed"
+  test_size: 0.2
+  random_state: 42
+  target_column: "target"
+  default_dataset: "auto"  # auto, breast_cancer, iris, california_housing, etc.
+
+model:
+  input_size: 100
+  hidden_size: 64
+  output_size: 1
+  learning_rate: 0.001
+  batch_size: 32
+  epochs: 100
+
+training:
+  early_stopping_patience: 10
+  cv_folds: 5
+  model_save_path: "./models/saved_models"
+
+datasets:
+  classification:
+    - breast_cancer
+    - iris
+    - wine
+    - digits
+  regression:
+    - california_housing
+    - diabetes
+    - boston
